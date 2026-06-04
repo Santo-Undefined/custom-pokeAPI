@@ -12,13 +12,13 @@ Send it back
 
 process
 
-[ ] make the POST communication work
+[x] make the POST communication work
     make a server
     read from connection and parse
-      [] get a request and parse it to a json object
-        
+      [x] get a request and parse it to a json object
+
     return json
 
-[ ] add support for actual pokeAPI
+[x] add support for actual pokeAPI
 
 [ ] 

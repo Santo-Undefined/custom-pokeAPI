@@ -17,8 +17,7 @@ const getPokemonInfo = async (pokemonInfo) => {
 
 const composePokemonCustomInfo = async (pokemonInfo) => {
   const pokemonData = await getPokemonInfo(pokemonInfo);
-  const extractedPokemonInfo = extractPokeInfo(pokemonData);
-  return extractedPokemonInfo;
+  return extractPokeInfo(pokemonData);
 };
 
 export const customPokeApiHandler = async (request) => {
